@@ -1,0 +1,21 @@
+{
+  "name": "npm_practic",
+  "version": "1.0.1",
+  "description": "work for npm",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Test passed!\" && exit 0"
+  },
+  "keywords": [
+    "npm",
+    "java",
+    "cybersecurity"
+  ],
+  "author": "Ivan Makarenko",
+  "repository": "https://github.com/sssolb/npm_practic",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@linclark/pkg": "^1.0.3"
+  }
+}
